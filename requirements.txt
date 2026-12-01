@@ -1,0 +1,10 @@
+numpy<2.0.0
+opencv-python
+insightface
+onnxruntime
+scikit-learn
+moviepy
+tqdm
+easyocr
+paddlepaddle  # สำหรับ Mac M-series แนะนำตัวนี้
+paddleocr
